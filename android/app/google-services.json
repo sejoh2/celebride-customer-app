@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "802331040884",
+    "project_id": "celebride-real-auth",
+    "storage_bucket": "celebride-real-auth.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:802331040884:android:03865f31b8341b511e0521",
+        "android_client_info": {
+          "package_name": "com.example.celeb_ride"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDUV8CObi985HvTjstOMfQ_DsHCCKUbWJg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
